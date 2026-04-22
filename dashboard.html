@@ -1,0 +1,14 @@
+<h2>Dashboard</h2>
+{% if active %}
+<p>Access Active</p>
+<a href="https://example.com">Use Service</a>
+{% else %}
+<p>Locked - Pay ₹100</p>
+<a href="upi://pay?pa=ajeyrajpandey-1@oksbi&pn=WebsiteService&am=100&cu=INR&tn=Monthly">
+Pay via GPay
+</a>
+<form method="POST" action="/upload" enctype="multipart/form-data">
+<input type="file" name="file">
+<button>Submit</button>
+</form>
+{% endif %}
